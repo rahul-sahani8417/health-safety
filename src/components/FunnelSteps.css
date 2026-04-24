@@ -1,0 +1,102 @@
+.funnel-steps {
+  overflow: hidden;
+}
+
+.steps-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.step-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 220px;
+  position: relative;
+  z-index: 2;
+  background-color: var(--light-gray);
+  padding: 20px 10px;
+}
+
+.step-number {
+  position: absolute;
+  top: -15px;
+  right: 20px;
+  font-size: 48px;
+  font-weight: 700;
+  color: rgba(204, 0, 0, 0.1);
+  font-family: var(--font-heading);
+}
+
+.step-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--dark-navy);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 24px;
+  transition: var(--transition);
+  border: 2px solid transparent;
+}
+
+.step-card:hover .step-icon {
+  border-color: var(--primary-red);
+  color: var(--primary-red);
+  transform: translateY(-5px);
+}
+
+.step-card h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+  font-family: var(--font-body);
+}
+
+.step-card p {
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.step-connector {
+  flex-grow: 1;
+  height: 2px;
+  background-color: var(--border-color);
+  position: relative;
+  top: -45px;
+  z-index: 1;
+}
+
+@media (max-width: 992px) {
+  .steps-container {
+    flex-direction: column;
+    gap: 48px;
+  }
+  
+  .step-connector {
+    display: none;
+  }
+  
+  .step-card {
+    width: 100%;
+    max-width: 320px;
+    padding: 32px 20px;
+    background-color: var(--white);
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .step-number {
+    top: 10px;
+    right: 20px;
+    font-size: 40px;
+  }
+}
